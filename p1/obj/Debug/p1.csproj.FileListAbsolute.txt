@@ -1,0 +1,10 @@
+C:\Users\Student\gitview\p1\bin\Debug\p1.exe.config
+C:\Users\Student\gitview\p1\bin\Debug\p1.exe
+C:\Users\Student\gitview\p1\bin\Debug\p1.pdb
+C:\Users\Student\gitview\p1\obj\Debug\p1.csproj.AssemblyReference.cache
+C:\Users\Student\gitview\p1\obj\Debug\p1.Form1.resources
+C:\Users\Student\gitview\p1\obj\Debug\p1.Properties.Resources.resources
+C:\Users\Student\gitview\p1\obj\Debug\p1.csproj.GenerateResource.cache
+C:\Users\Student\gitview\p1\obj\Debug\p1.csproj.CoreCompileInputs.cache
+C:\Users\Student\gitview\p1\obj\Debug\p1.exe
+C:\Users\Student\gitview\p1\obj\Debug\p1.pdb
